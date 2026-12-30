@@ -10,19 +10,19 @@ I help enterprise and public-sector organizations put cloud and AI into producti
 
 Each one covers a single technology area, runs in minutes and has tests, an architecture diagram and stated limits.
 
-| Area | Project | What it does | Tests |
-|---|---|---|---|
-| Claude and Copilot | **[enterprise-ops-skills](https://github.com/shankarajan/enterprise-ops-skills)** | Sixteen AI review skills for security, agents, integrations and infrastructure | ![tests](https://github.com/shankarajan/enterprise-ops-skills/actions/workflows/tests.yml/badge.svg) |
-| AI agents | **[agent-ops-guardrails](https://github.com/shankarajan/agent-ops-guardrails)** | Allow lists, human approval and an audit log for AI agents | ![tests](https://github.com/shankarajan/agent-ops-guardrails/actions/workflows/tests.yml/badge.svg) |
-| AI agents | **[agent-identity-register](https://github.com/shankarajan/agent-identity-register)** | Finds agents with no owner, unused access or a shared identity | ![tests](https://github.com/shankarajan/agent-identity-register/actions/workflows/tests.yml/badge.svg) |
-| Mobile and AI | **[mobile-ai-secure-backend](https://github.com/shankarajan/mobile-ai-secure-backend)** | Secure backend between an app and Gemini, Azure OpenAI or Bedrock | ![tests](https://github.com/shankarajan/mobile-ai-secure-backend/actions/workflows/tests.yml/badge.svg) |
-| GPU, NPU and tokens | **[ai-capacity-planner](https://github.com/shankarajan/ai-capacity-planner)** | Estimates GPU memory, GPU count and token cost | ![tests](https://github.com/shankarajan/ai-capacity-planner/actions/workflows/tests.yml/badge.svg) |
-| AWS | **[aws-security-guardrails](https://github.com/shankarajan/aws-security-guardrails)** | Service control policies and an IAM policy checker | ![tests](https://github.com/shankarajan/aws-security-guardrails/actions/workflows/tests.yml/badge.svg) |
-| Azure | **[azure-policy-guardrails](https://github.com/shankarajan/azure-policy-guardrails)** | Azure Policy definitions with a safe rollout guide | ![tests](https://github.com/shankarajan/azure-policy-guardrails/actions/workflows/tests.yml/badge.svg) |
-| VMware | **[vmware-migration-readiness](https://github.com/shankarajan/vmware-migration-readiness)** | Finds migration blockers and plans waves | ![tests](https://github.com/shankarajan/vmware-migration-readiness/actions/workflows/tests.yml/badge.svg) |
-| Certificates | **[certificate-47-day-readiness](https://github.com/shankarajan/certificate-47-day-readiness)** | Shows which TLS certificates the 100-day and 47-day limits will hurt | ![tests](https://github.com/shankarajan/certificate-47-day-readiness/actions/workflows/tests.yml/badge.svg) |
-| Disaster recovery | **[dr-readiness-kit](https://github.com/shankarajan/dr-readiness-kit)** | Runbooks, plus a check of test results against targets | ![tests](https://github.com/shankarajan/dr-readiness-kit/actions/workflows/tests.yml/badge.svg) |
-| All of the above | **[cloud-ai-reference-library](https://github.com/shankarajan/cloud-ai-reference-library)** | 130+ projects worth knowing, with [new releases every day](https://github.com/shankarajan/cloud-ai-reference-library/blob/main/UPDATES.md) | ![links](https://github.com/shankarajan/cloud-ai-reference-library/actions/workflows/links.yml/badge.svg) |
+| Area | Project | What it does |
+|---|---|---|
+| Claude and Copilot | **[enterprise-ops-skills](https://github.com/shankarajan/enterprise-ops-skills)** | Sixteen AI review skills for security, agents, integrations and infrastructure |
+| AI agents | **[agent-ops-guardrails](https://github.com/shankarajan/agent-ops-guardrails)** | Allow lists, human approval and an audit log for AI agents |
+| AI agents | **[agent-identity-register](https://github.com/shankarajan/agent-identity-register)** | Finds agents with no owner, unused access or a shared identity |
+| Mobile and AI | **[mobile-ai-secure-backend](https://github.com/shankarajan/mobile-ai-secure-backend)** | Secure backend between an app and Gemini, Azure OpenAI or Bedrock |
+| GPU, NPU and tokens | **[ai-capacity-planner](https://github.com/shankarajan/ai-capacity-planner)** | Estimates GPU memory, GPU count and token cost |
+| AWS | **[aws-security-guardrails](https://github.com/shankarajan/aws-security-guardrails)** | Service control policies and an IAM policy checker |
+| Azure | **[azure-policy-guardrails](https://github.com/shankarajan/azure-policy-guardrails)** | Azure Policy definitions with a safe rollout guide |
+| VMware | **[vmware-migration-readiness](https://github.com/shankarajan/vmware-migration-readiness)** | Finds migration blockers and plans waves |
+| Certificates | **[certificate-47-day-readiness](https://github.com/shankarajan/certificate-47-day-readiness)** | Shows which TLS certificates the 100-day and 47-day limits will hurt |
+| Disaster recovery | **[dr-readiness-kit](https://github.com/shankarajan/dr-readiness-kit)** | Runbooks, plus a check of test results against targets |
+| All of the above | **[cloud-ai-reference-library](https://github.com/shankarajan/cloud-ai-reference-library)** | 130+ projects worth knowing, with [new releases every day](https://github.com/shankarajan/cloud-ai-reference-library/blob/main/UPDATES.md) |
 
 ### Where to start
 
