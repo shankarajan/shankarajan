@@ -8,18 +8,25 @@ I help enterprise and public-sector organizations put cloud and AI into producti
 
 ## Projects
 
-Each one covers a single technology area, runs in minutes and has tests, an architecture diagram and stated limits.
+Each tool covers a single technology area, runs in minutes and has tests, an architecture diagram and stated limits.
 
 | Area | Project | What it does |
 |---|---|---|
-| Claude and Copilot | **[enterprise-ops-skills](https://github.com/shankarajan/enterprise-ops-skills)** | Eighteen AI review skills for security, agents, integrations, Citrix and compliance |
+| Claude and Copilot | **[enterprise-ops-skills](https://github.com/shankarajan/enterprise-ops-skills)** | Nineteen AI review skills for security, agents, integrations, VMware, Citrix and compliance |
 | AI agents | **[agent-ops-guardrails](https://github.com/shankarajan/agent-ops-guardrails)** | Allow lists, human approval and an audit log for AI agents |
 | AI agents | **[agent-identity-register](https://github.com/shankarajan/agent-identity-register)** | Finds agents with no owner, unused access or a shared identity |
+| AI agents | **[agent-task-boundaries](https://github.com/shankarajan/agent-task-boundaries)** | Limits each agent task to approved tools, with a safe stop |
+| AI search | **[rag-permission-tests](https://github.com/shankarajan/rag-permission-tests)** | Tests that AI search only returns what each user may read |
 | Mobile and AI | **[mobile-ai-secure-backend](https://github.com/shankarajan/mobile-ai-secure-backend)** | Secure backend between an app and Gemini, Azure OpenAI or Bedrock |
 | GPU, NPU and tokens | **[ai-capacity-planner](https://github.com/shankarajan/ai-capacity-planner)** | Estimates GPU memory, GPU count and token cost |
+| GPU | **[gpu-platform-security-baseline](https://github.com/shankarajan/gpu-platform-security-baseline)** | Checks a shared Kubernetes GPU platform for unsafe settings |
+| Integrations | **[cloud-integration-guardrails](https://github.com/shankarajan/cloud-integration-guardrails)** | Finds risky connections across Azure, AWS, Google Cloud, VCF and SaaS |
+| Data breach | **[integration-breach-response](https://github.com/shankarajan/integration-breach-response)** | Shows what a breached integration could reach, and what to do first |
 | AWS | **[aws-security-guardrails](https://github.com/shankarajan/aws-security-guardrails)** | Service control policies and an IAM policy checker |
 | Azure | **[azure-policy-guardrails](https://github.com/shankarajan/azure-policy-guardrails)** | Azure Policy definitions with a safe rollout guide |
 | VMware | **[vmware-migration-readiness](https://github.com/shankarajan/vmware-migration-readiness)** | Finds migration blockers and plans waves |
+| Citrix and NetScaler | **[netscaler-config-review](https://github.com/shankarajan/netscaler-config-review)** | Reviews a saved NetScaler configuration offline |
+| Compliance | **[compliance-evidence-map](https://github.com/shankarajan/compliance-evidence-map)** | Maps evidence to NIST, ISO 27001, SOC 2, HIPAA, PCI DSS and FedRAMP |
 | Certificates | **[certificate-47-day-readiness](https://github.com/shankarajan/certificate-47-day-readiness)** | Shows which TLS certificates the 100-day and 47-day limits will hurt |
 | Disaster recovery | **[dr-readiness-kit](https://github.com/shankarajan/dr-readiness-kit)** | Runbooks, plus a check of test results against targets |
 | All of the above | **[cloud-ai-reference-library](https://github.com/shankarajan/cloud-ai-reference-library)** | 130+ projects worth knowing, with a [digest of recent releases](https://github.com/shankarajan/cloud-ai-reference-library/blob/main/UPDATES.md) |
@@ -33,6 +40,7 @@ Each one covers a single technology area, runs in minutes and has tests, an arch
 - **Running Citrix or NetScaler?** See [eight use cases](https://github.com/shankarajan/enterprise-ops-skills/blob/main/examples/citrix-use-cases.md), from leaving version 2203 to safer remote access.
 - **Facing an audit?** Use the [evidence review skill](https://github.com/shankarajan/enterprise-ops-skills/blob/main/skills/compliance-evidence-review/SKILL.md) to find gaps and reuse evidence.
 - **Securing a cloud?** Begin with the rollout guide for [AWS](https://github.com/shankarajan/aws-security-guardrails#rollout) or [Azure](https://github.com/shankarajan/azure-policy-guardrails#rollout).
+- **Running VMware, VCF or NSX?** See the [use cases](https://github.com/shankarajan/enterprise-ops-skills/blob/main/examples/vmware-use-cases.md) for upgrades, patching and firewall review.
 - **Leaving VMware?** Run the [readiness check](https://github.com/shankarajan/vmware-migration-readiness#start) on your inventory.
 - **Not sure your recovery plan works?** Try the [tabletop exercise](https://github.com/shankarajan/dr-readiness-kit/blob/main/templates/tabletop-exercise.md). It only needs a meeting.
 
