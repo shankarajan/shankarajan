@@ -25,6 +25,8 @@ Each tool covers a single technology area, runs in minutes and has tests, an arc
 | AWS | **[aws-security-guardrails](https://github.com/shankarajan/aws-security-guardrails)** | Service control policies and an IAM policy checker |
 | Azure | **[azure-policy-guardrails](https://github.com/shankarajan/azure-policy-guardrails)** | Azure Policy definitions with a safe rollout guide |
 | VMware | **[vmware-migration-readiness](https://github.com/shankarajan/vmware-migration-readiness)** | Finds migration blockers and plans waves |
+| VMware | **[vmware-to-nutanix-ahv](https://github.com/shankarajan/vmware-to-nutanix-ahv)** | Hardware, vendors, build, cutover and 18 faults with fixes |
+| VMware | **[vmware-to-azure](https://github.com/shankarajan/vmware-to-azure)** | Landing zone, Azure Migrate, cutover and 17 faults with fixes |
 | Citrix and NetScaler | **[netscaler-config-review](https://github.com/shankarajan/netscaler-config-review)** | Reviews a saved NetScaler configuration offline |
 | Compliance | **[compliance-evidence-map](https://github.com/shankarajan/compliance-evidence-map)** | Maps evidence to NIST, ISO 27001, SOC 2, HIPAA, PCI DSS and FedRAMP |
 | Certificates | **[certificate-47-day-readiness](https://github.com/shankarajan/certificate-47-day-readiness)** | Shows which TLS certificates the 100-day and 47-day limits will hurt |
@@ -41,7 +43,7 @@ Each tool covers a single technology area, runs in minutes and has tests, an arc
 - **Facing an audit?** Use the [evidence review skill](https://github.com/shankarajan/enterprise-ops-skills/blob/main/skills/compliance-evidence-review/SKILL.md) to find gaps and reuse evidence.
 - **Securing a cloud?** Begin with the rollout guide for [AWS](https://github.com/shankarajan/aws-security-guardrails#rollout) or [Azure](https://github.com/shankarajan/azure-policy-guardrails#rollout).
 - **Running VMware, VCF or NSX?** See the [use cases](https://github.com/shankarajan/enterprise-ops-skills/blob/main/examples/vmware-use-cases.md) for upgrades, patching and firewall review.
-- **Leaving VMware?** Run the [readiness check](https://github.com/shankarajan/vmware-migration-readiness#start) on your inventory.
+- **Leaving VMware in 2027?** Follow the full guide for [Nutanix AHV](https://github.com/shankarajan/vmware-to-nutanix-ahv) or [Azure](https://github.com/shankarajan/vmware-to-azure).
 - **Not sure your recovery plan works?** Try the [tabletop exercise](https://github.com/shankarajan/dr-readiness-kit/blob/main/templates/tabletop-exercise.md). It only needs a meeting.
 
 ## What I do
