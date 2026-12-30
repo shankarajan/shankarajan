@@ -22,7 +22,7 @@ Each one covers a single technology area, runs in minutes and has tests, an arch
 | VMware | **[vmware-migration-readiness](https://github.com/shankarajan/vmware-migration-readiness)** | Finds migration blockers and plans waves |
 | Certificates | **[certificate-47-day-readiness](https://github.com/shankarajan/certificate-47-day-readiness)** | Shows which TLS certificates the 100-day and 47-day limits will hurt |
 | Disaster recovery | **[dr-readiness-kit](https://github.com/shankarajan/dr-readiness-kit)** | Runbooks, plus a check of test results against targets |
-| All of the above | **[cloud-ai-reference-library](https://github.com/shankarajan/cloud-ai-reference-library)** | 130+ projects worth knowing, with [new releases every day](https://github.com/shankarajan/cloud-ai-reference-library/blob/main/UPDATES.md) |
+| All of the above | **[cloud-ai-reference-library](https://github.com/shankarajan/cloud-ai-reference-library)** | 130+ projects worth knowing, with a [digest of recent releases](https://github.com/shankarajan/cloud-ai-reference-library/blob/main/UPDATES.md) |
 
 ### Where to start
 
