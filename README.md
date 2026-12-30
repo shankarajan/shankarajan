@@ -30,7 +30,7 @@ Each one covers a single technology area, runs in minutes and has tests, an arch
 - **Putting AI in a mobile app?** See [what the backend stops](https://github.com/shankarajan/mobile-ai-secure-backend#what-it-stops).
 - **Not sure which agents you run?** Start with the [agent register](https://github.com/shankarajan/agent-identity-register#start).
 - **Renewing certificates by hand?** Check your [workload before March 2027](https://github.com/shankarajan/certificate-47-day-readiness#start).
-- **Running Citrix or NetScaler?** Use the [review skill](https://github.com/shankarajan/enterprise-ops-skills/blob/main/skills/citrix-netscaler-review/SKILL.md) before your next upgrade.
+- **Running Citrix or NetScaler?** See [eight use cases](https://github.com/shankarajan/enterprise-ops-skills/blob/main/examples/citrix-use-cases.md), from leaving version 2203 to safer remote access.
 - **Facing an audit?** Use the [evidence review skill](https://github.com/shankarajan/enterprise-ops-skills/blob/main/skills/compliance-evidence-review/SKILL.md) to find gaps and reuse evidence.
 - **Securing a cloud?** Begin with the rollout guide for [AWS](https://github.com/shankarajan/aws-security-guardrails#rollout) or [Azure](https://github.com/shankarajan/azure-policy-guardrails#rollout).
 - **Leaving VMware?** Run the [readiness check](https://github.com/shankarajan/vmware-migration-readiness#start) on your inventory.
@@ -46,7 +46,7 @@ Each one covers a single technology area, runs in minutes and has tests, an arch
 | **Run several clouds under one set of rules** | Landing zones, hybrid networking, policy guardrails and cost control | Azure Policy, AWS SCPs, ExpressRoute, Terraform, Bicep |
 | **Close security gaps** | Zero Trust, IAM cleanup, identity hardening and threat detection | Conditional Access, Active Directory, GuardDuty, Defender |
 | **Prove they can recover** | RTO and RPO targets, runbooks and live failover tests | VMware SRM, Azure Site Recovery, Azure Backup, AWS Backup |
-| **Secure a Citrix or NetScaler estate** | Upgrade planning, TLS and sign-in hardening, and session policy review | Citrix Virtual Apps and Desktops, NetScaler ADC and Gateway |
+| **Secure a Citrix or NetScaler estate** | Version and licensing upgrades, TLS and sign-in hardening, and session policy review | Citrix Virtual Apps and Desktops, NetScaler ADC and Gateway |
 | **Get ready for an audit** | One set of evidence mapped to several frameworks, with gaps found early | NIST SP 800-53, ISO 27001, SOC 2, HIPAA, PCI DSS, FedRAMP |
 | **Automate delivery** | Infrastructure as code, pipelines and policy checks | Ansible, GitHub Actions, Azure DevOps, CloudFormation |
 
